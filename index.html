@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تقدير مجاني · Amkouy Stay – شركة تسيير العقارات بأكادير</title>
+<meta name="description" content="مالك عقار بأكادير؟ اكتشف كم يمكن أن يُدرّ عليك عقارك في الكراء السياحي. تقدير مجاني وبدون التزام.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1b45;--navy2:#13306b;--gold:#d8ad3c;--gold2:#f0d27a;--ink:#101a33;--mut:#5b6580;--line:#e3e6ee}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{font-family:Tajawal,system-ui,sans-serif;color:var(--ink);background:var(--navy) url(bg.jpg) center/cover fixed;position:relative;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(160deg,rgba(6,16,43,.93),rgba(10,27,69,.82) 55%,rgba(30,20,5,.8));z-index:0}
+main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:28px 18px 40px;display:flex;flex-direction:column;min-height:100vh;justify-content:center}
+.logo{width:200px;align-self:center;border-radius:14px;margin-bottom:22px;box-shadow:0 0 0 1px rgba(216,173,60,.5)}
+.badge{align-self:flex-start;border:1.5px solid var(--gold);color:var(--gold2);border-radius:99px;padding:6px 16px;font-size:14px;font-weight:700;margin-bottom:14px}
+h1{font-family:Cairo,sans-serif;font-weight:900;color:#fff;font-size:clamp(28px,6vw,38px);line-height:1.35;margin-bottom:10px}
+h1 em{color:var(--gold);font-style:normal}
+.sub{color:#dfe5f5;font-size:16px;line-height:1.7;margin-bottom:20px}
+.card{background:#fff;border-radius:24px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.45);border-top:4px solid var(--gold)}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-size:14px;font-weight:700;color:var(--mut);white-space:nowrap}
+.bar{flex:1;height:7px;border-radius:9px;background:#eceef4;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(270deg,var(--gold),var(--gold2));transition:width .35s}
+h2{font-family:Cairo,sans-serif;font-size:20px;line-height:1.5;margin-bottom:16px;font-weight:800}
+h2 b{color:var(--gold);margin-inline-end:6px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:start;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:15px 16px;margin-bottom:10px;font:700 16px Tajawal;color:var(--ink);cursor:pointer;transition:.15s}
+.opt:hover,.opt:focus-visible{border-color:var(--gold);background:#fffaf0;outline:none}
+.opt .r{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #b8bfd0}
+.opt.on{border-color:var(--navy2);background:#f2f6ff}
+.opt.on .r{border:7px solid var(--navy2)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:15px;font-weight:700;color:var(--mut);margin:0 0 6px}
+label small{font-weight:500;margin-inline-start:6px}
+input[type=text],input[type=tel],input[type=email],select{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:14px;font:500 16px Tajawal;color:var(--ink);background:#fff;margin-bottom:14px}
+.ltr{direction:ltr;text-align:right}
+input:focus,select:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.note{font-size:14px;color:var(--mut);line-height:1.7;margin:-4px 0 14px}
+.chk{display:flex;gap:10px;font-size:14.5px;color:var(--mut);line-height:1.6;margin-bottom:16px;font-weight:500}
+.chk input{width:20px;height:20px;flex:none;accent-color:var(--navy2);margin-top:3px}
+.cta{width:100%;border:0;border-radius:99px;padding:15px;font:800 18px Cairo;color:var(--navy);background:linear-gradient(270deg,var(--gold),var(--gold2));cursor:pointer;display:block}
+.cta:disabled{opacity:.4;cursor:not-allowed}
+.back{background:none;border:0;font:700 16px Tajawal;color:var(--ink);margin-top:14px;cursor:pointer;padding:4px 0}
+.err{color:#b3261e;font-size:14px;font-weight:700;margin:-8px 0 12px}
+.ok{width:64px;height:64px;border-radius:16px;background:var(--navy2);color:var(--gold2);display:grid;place-items:center;font-size:36px;margin:0 auto 14px}
+.ty{text-align:center}.ty h2{font-size:26px;margin-bottom:4px}.ty p.s{color:var(--mut);margin-bottom:20px}
+.st{display:flex;gap:14px;text-align:start;margin-bottom:16px}
+.st span{flex:none;width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;display:grid;place-items:center}
+.st b{display:block;font-family:Cairo}.st div{font-size:15.5px;color:#2b3550;line-height:1.6}
+.wa{text-decoration:none;text-align:center;margin-top:8px}
+.foot{text-align:center;color:#c9d2ea;font-size:14px;margin-top:18px}.foot a{color:#c9d2ea}
+@media(max-width:420px){.row{grid-template-columns:1fr}.card{padding:20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+ <img class="logo" alt="Amkouy Immobilier" src="data:image/jpeg;base64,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">
+ <div class="badge">🏡 للمالكين · تقدير مجاني</div>
+ <h1>كم يمكن أن <em>يُدرّ</em> عليك عقارك؟</h1>
+ <p class="sub">مخصص لمالكي العقارات بأكادير. تتصل بك Amkouy Stay مع تقديرك الشخصي، بدون أي التزام.</p>
+ <div class="card" id="card" aria-live="polite"></div>
+ <p class="foot">تقدير مجاني · بدون التزام · <a href="#" onclick="alert('نستعمل معلوماتك فقط للتواصل معك بخصوص تقدير عقارك.');return false">سياسة الخصوصية</a></p>
+</main>
+<script>
+// ====== للضبط ======
+const CONFIG={
+  WHATSAPP:"212662205930",  // رقم الواتساب بالصيغة الدولية بدون +
+  WEBHOOK_URL:"/api/lead",  // يحفظ الليدات في Supabase عبر api/lead.js (أو ضع رابط Google Apps Script)
+  PIXEL_ID:""               // معرّف Meta Pixel (اختياري)
+};
+// ===================
+if(CONFIG.PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src='https://connect.facebook.net/en_US/fbevents.js';s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script');fbq('init',CONFIG.PIXEL_ID);fbq('track','PageView')}
+const Q=[
+ {k:"proprio",q:"هل أنت مالك العقار المراد كراؤه؟",o:["نعم، أنا المالك","نعم، أملك عدة عقارات","أنا في طور اقتناء عقار","لا، أنا مستأجر / أبحث عن سكن"]},
+ {k:"situation",q:"اليوم، عقارك…",o:["مُكترى على المدى الطويل (عقد كراء عادي)","مُكترى على المدى القصير وأديره بنفسي","تديره شركة تسيير حالياً","فارغ / سكن ثانوي"]},
+ {k:"frein",q:"ما أكثر شيء يُثقلك اليوم؟",o:["الوقت الذي يأخذه (الرسائل، الاستقبال، التنظيف)","لست متأكداً أن عقاري مُستغَلّ بالكامل","أنا مبتدئ ولا أعرف من أين أبدأ","لست متواجداً في عين المكان (بعيد)","أريد ببساطة دخلاً أكبر"]},
+ {k:"attente",q:"ما الذي تنتظره أولاً من شركة التسيير؟",o:["رفع مداخيلي إلى أقصى حد","صفر تسيير واسترجاع وقتي","الطمأنينة والثقة","النصح والمواكبة"]}
+];
+const TYPES=["شقة","فيلا","رياض","استوديو","منزل","أخرى"],BEDS=["استوديو","1","2","3","4","5 فأكثر"];
+const OTHER="__other";
+const AREAS=[
+ ["🔥 الأحياء الأكثر طلباً للكراء السياحي",["مارينا أكادير","فونتي","أعالي فونتي","الكورنيش والواجهة البحرية","القطاع السياحي","تالبرجت (وسط المدينة)","الداخلة"]],
+ ["أحياء أخرى بأكادير",["الشرف","حي السلام","أنزا","تيليلا","الهدى","الحي المحمدي"]],
+ ["ضواحي أكادير",["تاغازوت","تامراغت","أورير"]]
+];
+const D={};let s=0;const $=i=>document.getElementById(i);const card=$('card');
+const P=new URLSearchParams(location.search);
+const SID=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random());
+function save(status){
+ if(!CONFIG.WEBHOOK_URL)return;
+ const p={session_id:SID,date:new Date().toISOString(),status,step:Math.min(s+1,6),...D,
+  utm_source:P.get('utm_source')||'',utm_medium:P.get('utm_medium')||'',utm_campaign:P.get('utm_campaign')||'',utm_content:P.get('utm_content')||'',fbclid:P.get('fbclid')||'',
+  page:location.href,referrer:document.referrer,device:/Mobi/i.test(navigator.userAgent)?'mobile':'desktop',lang:'ar'};
+ try{fetch(CONFIG.WEBHOOK_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)})}catch(e){}
+}
+const prog=()=>`<div class="prog"><div class="bar"><i style="width:${(s+1)/6*100}%"></i></div>المرحلة ${s+1}/6</div>`;
+const back=()=>s>0?`<button class="back" onclick="go(${s-1})">→ رجوع</button>`:'';
+function go(n){s=n;render();if(n>0)window.scrollTo({top:0,behavior:'smooth'})}
+function pick(k,v){D[k]=v;
+ if(k==='proprio'&&v.startsWith('لا')){save('non_proprietaire');card.innerHTML=`<h2>هذه الخدمة مخصصة للمالكين فقط</h2><p class="note">شكراً لاهتمامك. عُد إلينا عندما يكون لديك عقار تريد كراءه.</p><button class="back" onclick="go(0)">→ رجوع</button>`;return}
+ save('partial');setTimeout(()=>go(s+1),220);render()}
+const opts=l=>l.map(x=>`<option>${x}</option>`).join('');
+function render(){
+ if(s<4){const q=Q[s];
+  card.innerHTML=prog()+`<h2><b>${s+1}.</b>${q.q}</h2>`+q.o.map((o,i)=>`<button class="opt ${D[q.k]===o?'on':''}" onclick="pick('${q.k}',Q[${s}].o[${i}])"><span class="r"></span>${o}</button>`).join('')+back()}
+ else if(s===4){
+  card.innerHTML=prog()+`<h2><b>5.</b>حدّثنا عن عقارك</h2>
+  <div class="row"><div><label>نوع العقار</label><select id="type"><option value="">اختر…</option>${opts(TYPES)}</select></div>
+  <div><label>عدد الغرف</label><select id="beds"><option value="">اختر…</option>${opts(BEDS)}</select></div></div>
+  <label>الحي بأكادير</label><select id="area"><option value="">اختر حيّك…</option>
+  ${AREAS.map(g=>`<optgroup label="${g[0]}">${opts(g[1])}</optgroup>`).join('')}
+  <option value="${OTHER}">➕ حيّي غير موجود، سأضيفه</option></select>
+  <div id="oth" hidden><label>اسم حيّك أو منطقتك</label><input type="text" id="custom" placeholder="مثال: حي ... / إقامة ..." maxlength="80"></div>
+  <button class="cta" id="n5" disabled onclick="next5()">متابعة ←</button>`+back();
+  type.value=D.type||'';beds.value=D.chambres||'';
+  if(D.quartier_personnalise){area.value=OTHER;oth.hidden=false;custom.value=D.quartier_personnalise}else area.value=D.quartier||'';
+  [type,beds,area].forEach(e=>e.onchange=chk5);custom.oninput=chk5;chk5()}
+ else if(s===5){
+  card.innerHTML=prog()+`<h2><b>6.</b>أين نرسل لك تقديرك؟</h2>
+  <div class="row"><div><label>الاسم الشخصي</label><input type="text" id="nom" placeholder="اسمك" autocomplete="given-name" value="${D.prenom||''}"></div>
+  <div><label>رقم الهاتف</label><input class="ltr" type="tel" id="tel" placeholder="06 12 34 56 78" autocomplete="tel" value="${D.tel||''}"></div></div>
+  <p class="note">يصلك التقدير عبر الهاتف على هذا الرقم، فتأكد منه جيداً. فهو يختلف حسب عقارك وحيّك، ولا يمكن تحديده بجدية عبر البريد الإلكتروني.</p>
+  <label>البريد الإلكتروني <small>اختياري</small></label><input class="ltr" type="email" id="mail" placeholder="you@email.com" autocomplete="email" value="${D.email||''}">
+  <label class="chk"><input type="checkbox" id="ok"> أوافق على أن تتصل بي Amkouy Stay بخصوص تقدير عقاري.</label>
+  <p class="err" id="err" hidden></p>
+  <button class="cta" id="send" disabled onclick="submitLead()">احصل على تقديري المجاني</button>`+back();
+  [nom,tel,ok].forEach(e=>e.oninput=()=>send.disabled=!(nom.value.trim()&&tel.value.trim()&&ok.checked));send.disabled=true}
+ else thanks()}
+function chk5(){const o=area.value===OTHER;oth.hidden=!o;n5.disabled=!(type.value&&beds.value&&area.value&&(!o||custom.value.trim()))}
+function next5(){D.type=type.value;D.chambres=beds.value;D.ville="أكادير";
+ if(area.value===OTHER){D.quartier="(حي جديد)";D.quartier_personnalise=custom.value.trim();D.quartier_groupe="جديد"}
+ else{D.quartier=area.value;D.quartier_personnalise="";D.quartier_groupe=area.selectedOptions[0].parentElement.label}
+ save('partial');go(5)}
+const okTel=v=>/^(?:\+212|00212|0)[5-7]\d{8}$/.test(v.replace(/[\s.-]/g,''));
+function submitLead(){
+ if(!okTel(tel.value)){err.textContent='رقم غير صحيح. مثال: 06 12 34 56 78';err.hidden=false;return}
+ D.prenom=nom.value.trim();D.tel=tel.value.trim();D.email=mail.value.trim();D.consent="oui";
+ save('complete');if(window.fbq)fbq('track','Lead');s=5;thanks()}
+function thanks(){
+ const q=D.quartier_personnalise||D.quartier;
+ const msg=encodeURIComponent(`مرحباً، أنا ${D.prenom}. طلبت للتو تقديراً لـ ${D.type} (${D.chambres} غرف) في ${q} بأكادير.`);
+ card.innerHTML=`<div class="ty"><div class="ok">✓</div><h2>شكراً، تم التسجيل!</h2><p class="s">إليك ما سيحدث الآن:</p>
+ <div class="st"><span>1</span><div><b>مكالمة من 5 دقائق</b>لنفهم وضعك وأهدافك بشكل حقيقي.</div></div>
+ <div class="st"><span>2</span><div><b>نتأكد أننا نستطيع مساعدتك</b>نتحقق من أن عقارك مناسب وأننا نقدر فعلاً أن نفيدك.</div></div>
+ <div class="st"><span>3</span><div><b>زيارة مع مسيّر محلي</b>نحدد موعد زيارة مع فريق Amkouy Stay في منطقتك.</div></div>
+ <a class="cta wa" href="https://wa.me/${CONFIG.WHATSAPP}?text=${msg}">اربح الوقت: راسلنا على واتساب</a></div>`}
+render();
+</script>
+</body>
+</html>
