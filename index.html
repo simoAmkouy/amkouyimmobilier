@@ -61,7 +61,7 @@ input:focus,select:focus{outline:2px solid var(--gold);border-color:var(--gold)}
  <h1>كم يمكن أن <em>يُدرّ</em> عليك عقارك؟</h1>
  <p class="sub">مخصص لمالكي العقارات بأكادير. تتصل بك Amkouy Stay مع تقديرك الشخصي، بدون أي التزام.</p>
  <div class="card" id="card" aria-live="polite"></div>
- <p class="foot">تقدير مجاني · بدون التزام · <a href="#" onclick="alert('نستعمل معلوماتك فقط للتواصل معك بخصوص تقدير عقارك.');return false">سياسة الخصوصية</a></p>
+ <p class="foot">تقدير مجاني · بدون التزام · <a href="/privacy.html" target="_blank" rel="noopener">سياسة الخصوصية</a></p>
 </main>
 <script>
 // ====== للضبط ======
@@ -100,7 +100,7 @@ const back=()=>s>0?`<button class="back" onclick="go(${s-1})">→ رجوع</butt
 function go(n){s=n;render();if(n>0)window.scrollTo({top:0,behavior:'smooth'})}
 function pick(k,v){D[k]=v;
  if(k==='proprio'&&v.startsWith('لا')){save('non_proprietaire');card.innerHTML=`<h2>هذه الخدمة مخصصة للمالكين فقط</h2><p class="note">شكراً لاهتمامك. عُد إلينا عندما يكون لديك عقار تريد كراءه.</p><button class="back" onclick="go(0)">→ رجوع</button>`;return}
- save('partial');setTimeout(()=>go(s+1),220);render()}
+ save('partial');const t=s;setTimeout(()=>{if(s===t)go(t+1)},220);render()}
 const opts=l=>l.map(x=>`<option>${x}</option>`).join('');
 function render(){
  if(s<4){const q=Q[s];
